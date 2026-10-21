@@ -27,6 +27,10 @@ SELF_REFLECTION = ("You are a Python programming assistant. You will be given a 
 TESTS = ("You are an AI coding assistant that can write unique, diverse, and intuitive unit tests for functions given "
          "the signature and docstring. Reply with one `assert` statement per line and nothing else.")
 MAX_TESTS = 6
+# as in the authors' executor: models restate the signature and often drop the prompt's imports (List, Tuple...)
+IMPORT_HEADER = ("from typing import *\nimport math\nimport re\nimport sys\nimport copy\nimport datetime\n"
+                 "import itertools\nimport collections\nimport heapq\nimport statistics\nimport functools\n"
+                 "import hashlib\nimport string\nfrom collections import *\n\n")
 
 
 @dataclass
@@ -65,7 +69,7 @@ def run_tests(code: str, tests: list[str], timeout: float = 5) -> tuple[bool, st
     """Each test on its own, so the feedback says which passed and which failed, as in the paper."""
     passed, failed = [], []
     for t in tests:
-        r = run(code + "\n\n" + t + "\n", timeout)
+        r = run(IMPORT_HEADER + code + "\n\n" + t + "\n", timeout)
         if r.passed:
             passed.append(t)
         else:
@@ -102,4 +106,4 @@ def reflexion(llm: LLM, task_id: str, prompt: str, entry_point: str, max_iters: 
 
 def hidden_pass(code: str, test: str, entry_point: str) -> bool:
     """HumanEval's own check: the hidden `check(candidate)` function on the submission."""
-    return run(f"{code}\n\n{test}\n\ncheck({entry_point})\n", timeout=15).passed
+    return run(f"{IMPORT_HEADER}{code}\n\n{test}\n\ncheck({entry_point})\n", timeout=15).passed

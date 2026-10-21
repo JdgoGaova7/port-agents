@@ -50,3 +50,9 @@ def test_reflexion_loop_fixes_with_reflection():
     assert trace.internal_pass == [False, True]
     assert hidden_pass(trace.submission, "def check(f):\n    assert f(2, 2) == 4", "add")
     assert not hidden_pass(WRONG, "def check(f):\n    assert f(2, 2) == 4", "add")
+
+
+def test_dropped_typing_imports_do_not_fail_a_correct_solution():
+    code = "def first(xs: List[int]) -> int:\n    return xs[0]\n"
+    assert run_tests(code, ["assert first([3, 4]) == 3"])[0]
+    assert hidden_pass(code, "def check(f):\n    assert f([1]) == 1", "first")
