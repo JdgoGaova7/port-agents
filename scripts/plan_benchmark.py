@@ -44,7 +44,10 @@ def main(args):
                        "llm_reflexion": {"feasible": best is not None, "cost": best.cost if best else None,
                                          "attempts": len(trace.attempts), "seconds": round(llm_seconds, 1),
                                          "violations_per_attempt": [len(a.violations) for a in trace.attempts]},
-                       "reflections": trace.reflections}
+                       "reflections": trace.reflections,
+                       "plans": {"cpsat": [a.__dict__ for a in opt.plan],
+                                 "llm_once": [a.__dict__ for a in trace.first.plan],
+                                 "llm_reflexion": [a.__dict__ for a in best.plan] if best else None}}
                 f.write(json.dumps(row) + "\n")
                 f.flush()
                 print(f"  {inst.name:8} opt {opt.objective:4} fcfs {row['fcfs']['cost']:4} "
