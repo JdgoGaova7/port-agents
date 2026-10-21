@@ -1,0 +1,18 @@
+server {
+    listen 8080;
+    root /usr/share/nginx/html;
+
+    # resolve the API at request time: at pod start the cluster DNS may not answer yet
+    resolver ${NGINX_LOCAL_RESOLVERS} valid=10s;
+    set $api ${API_UPSTREAM};
+
+    location /api/ {
+        rewrite ^/api/(.*)$ /$1 break;
+        proxy_pass $api;
+        proxy_read_timeout 300s;
+    }
+
+    location / {
+        try_files $uri /index.html;
+    }
+}
