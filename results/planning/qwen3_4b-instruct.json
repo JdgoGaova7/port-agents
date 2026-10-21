@@ -1,0 +1,36 @@
+{
+ "model": "qwen3_4b-instruct",
+ "n8": {
+  "instances": 10,
+  "cpsat_optimal": 10,
+  "fcfs_gap_pct": 5.981956943113213,
+  "llm_once_feasible": 0.0,
+  "llm_once_gap_pct_when_feasible": null,
+  "llm_once_beats_fcfs": 0,
+  "llm_reflexion_feasible": 0.0,
+  "llm_reflexion_gap_pct_when_feasible": null,
+  "llm_reflexion_beats_fcfs": 0
+ },
+ "n12": {
+  "instances": 10,
+  "cpsat_optimal": 10,
+  "fcfs_gap_pct": 15.134444742459124,
+  "llm_once_feasible": 0.0,
+  "llm_once_gap_pct_when_feasible": null,
+  "llm_once_beats_fcfs": 0,
+  "llm_reflexion_feasible": 0.0,
+  "llm_reflexion_gap_pct_when_feasible": null,
+  "llm_reflexion_beats_fcfs": 0
+ },
+ "n16": {
+  "instances": 10,
+  "cpsat_optimal": 10,
+  "fcfs_gap_pct": 20.940449923734768,
+  "llm_once_feasible": 0.0,
+  "llm_once_gap_pct_when_feasible": null,
+  "llm_once_beats_fcfs": 0,
+  "llm_reflexion_feasible": 0.0,
+  "llm_reflexion_gap_pct_when_feasible": null,
+  "llm_reflexion_beats_fcfs": 0
+ }
+}
