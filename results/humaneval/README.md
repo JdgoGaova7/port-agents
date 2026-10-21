@@ -23,9 +23,10 @@ How good are the tests it writes for itself (first implementation, the paper's t
 |---:|---:|---:|---:|
 | 75.6% | 7.9% | 4.9% | 11.6% |
 
-The dangerous cell is the third one, a wrong solution that passes its own tests and gets submitted: 4.9% here, against
-1.4% for GPT-4 on HumanEval in the paper. 12 problems got no valid tests at all.
+The dangerous cell is the third one, a wrong solution that passes its own tests and gets submitted: of the solutions
+that pass their own tests, 6.1% are wrong here, against 1.4% for GPT-4 on HumanEval in the paper. 12 problems got no
+valid tests at all.
 
 **A measurement bug that would have flattered Reflexion:** when the model restates the signature it often drops the
 prompt's `from typing import List`. Without the import header the authors' executor adds, my first run scored the base
-at 32% and Reflexion "fixed" most of it, by adding imports after seeing the NameError. That run was discarded.
+at 32% on the first 22 problems and Reflexion "fixed" most of it, by adding imports after seeing the NameError. That run was discarded.
