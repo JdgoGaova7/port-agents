@@ -1,0 +1,31 @@
+[project]
+name = "port-agents"
+version = "0.1.0"
+description = "Berth planning for a container terminal: an LLM agent with Reflexion against an exact CP-SAT solver, and the LLM as the interface"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=5.1.0",
+    "fastapi>=0.156.5",
+    "httpx>=0.28.1",
+    "numpy>=2.5.4",
+    "ortools>=9.15.6755",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.28,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.17.1",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "SIM", "UP", "PL"]
+ignore = ["PLR2004", "PLR0913", "PLR0912", "PLR0915", "PLC0415"]
