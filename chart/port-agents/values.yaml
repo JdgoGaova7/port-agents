@@ -1,0 +1,20 @@
+api:
+  image: port-agents-api:local
+  replicas: 1
+  model: qwen3:4b-instruct
+  # Ollama runs on the host, where the GPU is; k3d resolves this name to the host
+  ollamaUrl: http://host.k3d.internal:11434
+  resources:
+    requests: {cpu: 250m, memory: 256Mi}
+    limits: {cpu: "2", memory: 1Gi}
+
+web:
+  image: port-agents-web:local
+  replicas: 1
+  resources:
+    requests: {cpu: 50m, memory: 32Mi}
+    limits: {cpu: 250m, memory: 128Mi}
+
+ingress:
+  enabled: true
+  className: traefik

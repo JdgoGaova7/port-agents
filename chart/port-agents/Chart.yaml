@@ -1,0 +1,6 @@
+apiVersion: v2
+name: port-agents
+description: Berth planning board with an LLM interface and a CP-SAT solver
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
