@@ -10,7 +10,8 @@ case "${1:-help}" in
   plans)     uv run scripts/plan_benchmark.py --model "${2:-qwen3:4b-instruct}" ;;
   interface) uv run scripts/interface_benchmark.py --model "${2:-qwen3:4b-instruct}" ;;
   gate)      uv run scripts/quality_gate.py ;;
+  k3d)       scripts/deploy_k3d.sh ;;
   api)       uv run uvicorn port_agents.entrypoints.api:app --port 8001 ;;
   web)       cd web && PATH=$HOME/.local/opt/node/bin:$PATH npm run dev ;;
-  *)         echo "usage: ./run.sh test|ollama|humaneval|plans|interface|gate|api|web [model]" ;;
+  *)         echo "usage: ./run.sh test|ollama|humaneval|plans|interface|gate|k3d|api|web [model]" ;;
 esac
