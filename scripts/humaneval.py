@@ -3,7 +3,7 @@ strategy, one sample) and of the Reflexion submission, plus the paper's table of
 
 Resumable: one JSON line per problem in data/humaneval/<model>.jsonl.
 
-usage: uv run scripts/humaneval.py --model qwen3:4b-instruct
+usage: uv run --group bench scripts/humaneval.py --model qwen3:4b-instruct
 """
 import argparse
 import json

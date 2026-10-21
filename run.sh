@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
 case "${1:-help}" in
   test)      uv run pytest -q && uv run ruff check src scripts tests ;;
   ollama)    ollama serve ;;
-  humaneval) uv run scripts/humaneval.py --model "${2:-qwen3:4b-instruct}" ;;
+  humaneval) uv run --group bench scripts/humaneval.py --model "${2:-qwen3:4b-instruct}" ;;
   plans)     uv run scripts/plan_benchmark.py --model "${2:-qwen3:4b-instruct}" ;;
   interface) uv run scripts/interface_benchmark.py --model "${2:-qwen3:4b-instruct}" ;;
   gate)      uv run scripts/quality_gate.py ;;
