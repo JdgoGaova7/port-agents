@@ -1,10 +1,11 @@
 {
  "model": "qwen3:4b-instruct",
+ "mode": "llm",
  "requests": 100,
- "exact": 0.89,
- "exact_english": 0.88,
+ "exact": 0.91,
+ "exact_english": 0.92,
  "exact_spanish": 0.9,
- "wrong_but_plan_still_respects_request": 4,
+ "wrong_but_plan_still_respects_request": 2,
  "rows": [
   {
    "instance": "n8-s0",
@@ -1584,18 +1585,7 @@
    "parsed": {
     "delays": [],
     "keep": [
-     "V05",
-     "V01",
-     "V08",
-     "V04",
-     "V10",
-     "V06",
-     "V03",
-     "V09",
-     "V07",
-     "V02",
-     "V12",
-     "V11"
+     "V05"
     ],
     "max_cranes": [
      {
@@ -1604,6 +1594,10 @@
      },
      {
       "cranes": 2,
+      "vessel": "V10"
+     },
+     {
+      "cranes": 4,
       "vessel": "V06"
      },
      {
@@ -2030,18 +2024,13 @@
    },
    "parsed": {
     "delays": [],
-    "keep": [],
+    "keep": [
+     "V02"
+    ],
     "max_cranes": [],
-    "positions": [
-     {
-      "max_metre": 800,
-      "min_metre": 0,
-      "vessel": "V02"
-     }
-    ]
+    "positions": []
    },
-   "exact": false,
-   "plan_respects_truth": true
+   "exact": true
   },
   {
    "instance": "n12-s2",
@@ -2474,16 +2463,9 @@
      "V14"
     ],
     "max_cranes": [],
-    "positions": [
-     {
-      "max_metre": 800,
-      "min_metre": 0,
-      "vessel": "V14"
-     }
-    ]
+    "positions": []
    },
-   "exact": false,
-   "plan_respects_truth": true
+   "exact": true
   },
   {
    "instance": "n16-s0",

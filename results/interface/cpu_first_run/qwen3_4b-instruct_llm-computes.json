@@ -1,0 +1,3031 @@
+{
+ "model": "qwen3:4b-instruct",
+ "requests": 100,
+ "exact": 0.89,
+ "exact_english": 0.88,
+ "exact_spanish": 0.9,
+ "wrong_but_plan_still_respects_request": 4,
+ "rows": [
+  {
+   "instance": "n8-s0",
+   "request": "Put Baru with its stern somewhere from 220 m to 280 m.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V02",
+      "min_metre": 220,
+      "max_metre": 280
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 280,
+      "min_metre": 220,
+      "vessel": "V02"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s0",
+   "request": "El Dorado no puede atracar antes de la hora 78.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V04",
+      "earliest_hour": 78
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 78,
+      "vessel": "V05"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": false,
+   "plan_respects_truth": false
+  },
+  {
+   "instance": "n8-s0",
+   "request": "Don't berth Humboldt before hour 84.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V08",
+      "earliest_hour": 84
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 84,
+      "vessel": "V08"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s0",
+   "request": "Nos avisan que el Faro llega 12 horas tarde.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V06",
+      "earliest_hour": 52
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 52,
+      "vessel": "V06"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s0",
+   "request": "Humboldt must berth between metre 440 and 520, near its yard block.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V08",
+      "min_metre": 440,
+      "max_metre": 520
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 520,
+      "min_metre": 440,
+      "vessel": "V08"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s0",
+   "request": "El Humboldt no puede atracar antes de la hora 90. El Galeon viene con 6 horas de retraso.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V08",
+      "earliest_hour": 90
+     },
+     {
+      "vessel": "V07",
+      "earliest_hour": 67
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 90,
+      "vessel": "V08"
+     },
+     {
+      "earliest_hour": 67,
+      "vessel": "V07"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s0",
+   "request": "Baru is running 7 hours late.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V02",
+      "earliest_hour": 45
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 45,
+      "vessel": "V02"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s0",
+   "request": "No muevan al Aurora, ya está confirmado con la naviera. Mantengan el plan del Baru como está.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V01",
+     "V02"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V01",
+     "V02"
+    ],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s0",
+   "request": "Esmeralda can't start until hour 56, customs hold.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V05",
+      "earliest_hour": 56
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 56,
+      "vessel": "V05"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s0",
+   "request": "Ubiquen al Aurora con la popa entre 290 y 390 metros.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V01",
+      "min_metre": 290,
+      "max_metre": 390
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 390,
+      "min_metre": 290,
+      "vessel": "V01"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s1",
+   "request": "Heads up: Dorado will arrive 10 h behind schedule.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V04",
+      "earliest_hour": 44
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 44,
+      "vessel": "V04"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s1",
+   "request": "Mantengan el plan del Galeon como está.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V07"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V07"
+    ],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s1",
+   "request": "One of the cranes on Dorado is down; it can only get 1. Galeon must berth between metre 390 and 470, near its yard block.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V07",
+      "min_metre": 390,
+      "max_metre": 470
+     }
+    ],
+    "max_cranes": [
+     {
+      "vessel": "V04",
+      "cranes": 1
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V04"
+     }
+    ],
+    "positions": [
+     {
+      "max_metre": 470,
+      "min_metre": 390,
+      "vessel": "V07"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s1",
+   "request": "El Aurora tiene que quedar entre el metro 430 y el 500.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V01",
+      "min_metre": 430,
+      "max_metre": 500
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 500,
+      "min_metre": 430,
+      "vessel": "V01"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s1",
+   "request": "Galeon gets at most 1 cranes this call.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V07",
+      "cranes": 1
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V07"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s1",
+   "request": "No muevan al Faro, ya está confirmado con la naviera.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V06"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V06"
+    ],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s1",
+   "request": "Don't berth Esmeralda before hour 9.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V05",
+      "earliest_hour": 9
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 9,
+      "vessel": "V05"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s1",
+   "request": "Se dañó una grúa: el Galeon solo puede trabajar con 2.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V07",
+      "cranes": 2
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 2,
+      "vessel": "V07"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s1",
+   "request": "Don't berth Baru before hour 64.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V02",
+      "earliest_hour": 64
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 64,
+      "vessel": "V02"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s1",
+   "request": "Que el Galeon no empiece antes de la hora 62.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V07",
+      "earliest_hour": 62
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 62,
+      "vessel": "V07"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s2",
+   "request": "Don't berth Faro before hour 55. Humboldt must berth between metre 80 and 220, near its yard block.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V06",
+      "earliest_hour": 55
+     }
+    ],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V08",
+      "min_metre": 80,
+      "max_metre": 220
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 55,
+      "vessel": "V06"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 220,
+      "min_metre": 80,
+      "vessel": "V08"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s2",
+   "request": "Se dañó una grúa: el Faro solo puede trabajar con 1. El Aurora viene con 8 horas de retraso.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V01",
+      "earliest_hour": 15
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V06",
+      "cranes": 1
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 15,
+      "vessel": "V01"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V06"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s2",
+   "request": "Humboldt gets at most 1 cranes this call. Leave Galeon exactly where it is.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V07"
+    ],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V08",
+      "cranes": 1
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V07"
+    ],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V08"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s2",
+   "request": "Se dañó una grúa: el Dorado solo puede trabajar con 3. El Esmeralda tiene que quedar entre el metro 450 y el 510.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V05",
+      "min_metre": 450,
+      "max_metre": 510
+     }
+    ],
+    "max_cranes": [
+     {
+      "vessel": "V04",
+      "cranes": 3
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 3,
+      "vessel": "V04"
+     }
+    ],
+    "positions": [
+     {
+      "max_metre": 510,
+      "min_metre": 450,
+      "vessel": "V05"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s2",
+   "request": "Baru gets at most 2 cranes this call.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V02",
+      "cranes": 2
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 2,
+      "vessel": "V02"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s2",
+   "request": "El Dorado viene con 10 horas de retraso.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V04",
+      "earliest_hour": 75
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 65,
+      "vessel": "V04"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": false,
+   "plan_respects_truth": false
+  },
+  {
+   "instance": "n8-s2",
+   "request": "Aurora is running 8 hours late.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V01",
+      "earliest_hour": 15
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 15,
+      "vessel": "V01"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s2",
+   "request": "El Esmeralda tiene que quedar entre el metro 170 y el 220.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V05",
+      "min_metre": 170,
+      "max_metre": 220
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 220,
+      "min_metre": 170,
+      "vessel": "V05"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s2",
+   "request": "Humboldt is running 11 hours late.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V08",
+      "earliest_hour": 28
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 28,
+      "vessel": "V08"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s2",
+   "request": "El Caribe viene con 5 horas de retraso.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V03",
+      "earliest_hour": 25
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 25,
+      "vessel": "V03"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s3",
+   "request": "Humboldt can't start until hour 66, customs hold.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V08",
+      "earliest_hour": 66
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 66,
+      "vessel": "V08"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s3",
+   "request": "El Aurora tiene que quedar entre el metro 10 y el 110. Se dañó una grúa: el Dorado solo puede trabajar con 1.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V01",
+      "min_metre": 10,
+      "max_metre": 110
+     }
+    ],
+    "max_cranes": [
+     {
+      "vessel": "V04",
+      "cranes": 1
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V04"
+     }
+    ],
+    "positions": [
+     {
+      "max_metre": 110,
+      "min_metre": 10,
+      "vessel": "V01"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s3",
+   "request": "One of the cranes on Humboldt is down; it can only get 3.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V08",
+      "cranes": 3
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 3,
+      "vessel": "V08"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s3",
+   "request": "Máximo 1 grúas para el Dorado. Se dañó una grúa: el Baru solo puede trabajar con 3.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V04",
+      "cranes": 1
+     },
+     {
+      "vessel": "V02",
+      "cranes": 3
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V04"
+     },
+     {
+      "cranes": 3,
+      "vessel": "V02"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s3",
+   "request": "Leave Esmeralda exactly where it is.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V05"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V05"
+    ],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s3",
+   "request": "Ubiquen al Dorado con la popa entre 30 y 120 metros. Mantengan el plan del Baru como está.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V02"
+    ],
+    "positions": [
+     {
+      "vessel": "V04",
+      "min_metre": 30,
+      "max_metre": 120
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V02"
+    ],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 120,
+      "min_metre": 30,
+      "vessel": "V04"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s3",
+   "request": "Dorado can't start until hour 30, customs hold.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V04",
+      "earliest_hour": 30
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 30,
+      "vessel": "V04"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s3",
+   "request": "El Faro no puede atracar antes de la hora 19.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V06",
+      "earliest_hour": 19
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 19,
+      "vessel": "V06"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s3",
+   "request": "Esmeralda can't start until hour 79, customs hold.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V05",
+      "earliest_hour": 79
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 79,
+      "vessel": "V05"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n8-s3",
+   "request": "Que el Humboldt no empiece antes de la hora 69. El Dorado viene con 5 horas de retraso.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V08",
+      "earliest_hour": 69
+     },
+     {
+      "vessel": "V04",
+      "earliest_hour": 24
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 69,
+      "vessel": "V08"
+     },
+     {
+      "earliest_hour": 24,
+      "vessel": "V04"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s0",
+   "request": "One of the cranes on Jaguar is down; it can only get 3.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V10",
+      "cranes": 3
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 3,
+      "vessel": "V10"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s0",
+   "request": "Nos avisan que el Faro llega 4 horas tarde.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V06",
+      "earliest_hour": 44
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 44,
+      "vessel": "V06"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s0",
+   "request": "Don't berth Aurora before hour 56.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V01",
+      "earliest_hour": 56
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 56,
+      "vessel": "V01"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s0",
+   "request": "El Iguana no puede atracar antes de la hora 7. Mantengan el plan del Galeon como está.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V09",
+      "earliest_hour": 7
+     }
+    ],
+    "keep": [
+     "V07"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 7,
+      "vessel": "V09"
+     }
+    ],
+    "keep": [
+     "V07"
+    ],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s0",
+   "request": "Iguana is running 8 hours late.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V09",
+      "earliest_hour": 8
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 8,
+      "vessel": "V09"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s0",
+   "request": "El Humboldt viene con 6 horas de retraso.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V08",
+      "earliest_hour": 76
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 76,
+      "vessel": "V08"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s0",
+   "request": "Iguana must berth between metre 180 and 300, near its yard block.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V09",
+      "min_metre": 180,
+      "max_metre": 300
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 300,
+      "min_metre": 180,
+      "vessel": "V09"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s0",
+   "request": "Ubiquen al Kogui con la popa entre 270 y 390 metros. Que el Aurora no empiece antes de la hora 63.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V01",
+      "earliest_hour": 63
+     }
+    ],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V11",
+      "min_metre": 270,
+      "max_metre": 390
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 63,
+      "vessel": "V01"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 390,
+      "min_metre": 270,
+      "vessel": "V11"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s0",
+   "request": "Kogui must berth between metre 110 and 180, near its yard block.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V11",
+      "min_metre": 110,
+      "max_metre": 180
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 180,
+      "min_metre": 110,
+      "vessel": "V11"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s0",
+   "request": "Se dañó una grúa: el Kogui solo puede trabajar con 1.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V11",
+      "cranes": 1
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V11"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s1",
+   "request": "Caribe gets at most 2 cranes this call.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V03",
+      "cranes": 2
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 2,
+      "vessel": "V03"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s1",
+   "request": "El Galeon no puede atracar antes de la hora 74.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V07",
+      "earliest_hour": 74
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 74,
+      "vessel": "V07"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s1",
+   "request": "Leave Faro exactly where it is. Esmeralda gets at most 1 cranes this call.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V06"
+    ],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V05",
+      "cranes": 1
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V05",
+     "V01",
+     "V08",
+     "V04",
+     "V10",
+     "V06",
+     "V03",
+     "V09",
+     "V07",
+     "V02",
+     "V12",
+     "V11"
+    ],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V05"
+     },
+     {
+      "cranes": 2,
+      "vessel": "V06"
+     },
+     {
+      "cranes": 4,
+      "vessel": "V03"
+     },
+     {
+      "cranes": 4,
+      "vessel": "V09"
+     },
+     {
+      "cranes": 3,
+      "vessel": "V07"
+     },
+     {
+      "cranes": 3,
+      "vessel": "V02"
+     },
+     {
+      "cranes": 2,
+      "vessel": "V12"
+     },
+     {
+      "cranes": 4,
+      "vessel": "V11"
+     }
+    ],
+    "positions": []
+   },
+   "exact": false,
+   "plan_respects_truth": false
+  },
+  {
+   "instance": "n12-s1",
+   "request": "El Faro tiene que quedar entre el metro 60 y el 150.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V06",
+      "min_metre": 60,
+      "max_metre": 150
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 150,
+      "min_metre": 60,
+      "vessel": "V06"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s1",
+   "request": "Jaguar is running 9 hours late.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V10",
+      "earliest_hour": 46
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 37,
+      "vessel": "V10"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": false,
+   "plan_respects_truth": false
+  },
+  {
+   "instance": "n12-s1",
+   "request": "No muevan al Caribe, ya está confirmado con la naviera. Mantengan el plan del Jaguar como está.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V03",
+     "V10"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V03",
+     "V10"
+    ],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s1",
+   "request": "Put Baru with its stern somewhere from 290 m to 410 m.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V02",
+      "min_metre": 290,
+      "max_metre": 410
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 410,
+      "min_metre": 290,
+      "vessel": "V02"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s1",
+   "request": "Se dañó una grúa: el Jaguar solo puede trabajar con 1. Máximo 2 grúas para el Caribe.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V10",
+      "cranes": 1
+     },
+     {
+      "vessel": "V03",
+      "cranes": 2
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V10"
+     },
+     {
+      "cranes": 2,
+      "vessel": "V03"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s1",
+   "request": "Faro gets at most 2 cranes this call. Don't berth Baru before hour 64.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V02",
+      "earliest_hour": 64
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V06",
+      "cranes": 2
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 64,
+      "vessel": "V02"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 2,
+      "vessel": "V06"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s1",
+   "request": "El Esmeralda viene con 5 horas de retraso.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V05",
+      "earliest_hour": 8
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 8,
+      "vessel": "V05"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s2",
+   "request": "Don't berth Esmeralda before hour 21.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V05",
+      "earliest_hour": 21
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 21,
+      "vessel": "V05"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s2",
+   "request": "No muevan al Dorado, ya está confirmado con la naviera.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V04"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V04"
+    ],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s2",
+   "request": "Leave Lucero exactly where it is.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V12"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V12"
+    ],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s2",
+   "request": "El Aurora tiene que quedar entre el metro 10 y el 100. El Baru viene con 6 horas de retraso.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V02",
+      "earliest_hour": 45
+     }
+    ],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V01",
+      "min_metre": 10,
+      "max_metre": 100
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 43,
+      "vessel": "V02"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 100,
+      "min_metre": 10,
+      "vessel": "V01"
+     }
+    ]
+   },
+   "exact": false,
+   "plan_respects_truth": false
+  },
+  {
+   "instance": "n12-s2",
+   "request": "Leave Galeon exactly where it is.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V07"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V07"
+    ],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s2",
+   "request": "Ubiquen al Dorado con la popa entre 0 y 120 metros.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V04",
+      "min_metre": 0,
+      "max_metre": 120
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 120,
+      "min_metre": 0,
+      "vessel": "V04"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s2",
+   "request": "Whatever you do, don't touch Baru's berth.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V02"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 800,
+      "min_metre": 0,
+      "vessel": "V02"
+     }
+    ]
+   },
+   "exact": false,
+   "plan_respects_truth": true
+  },
+  {
+   "instance": "n12-s2",
+   "request": "El Lucero tiene que quedar entre el metro 400 y el 540.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V12",
+      "min_metre": 400,
+      "max_metre": 540
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 540,
+      "min_metre": 400,
+      "vessel": "V12"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s2",
+   "request": "Put Iguana with its stern somewhere from 160 m to 290 m. Aurora can't start until hour 12, customs hold.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V01",
+      "earliest_hour": 12
+     }
+    ],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V09",
+      "min_metre": 160,
+      "max_metre": 290
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 12,
+      "vessel": "V01"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 290,
+      "min_metre": 160,
+      "vessel": "V09"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s2",
+   "request": "El Humboldt no puede atracar antes de la hora 31.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V08",
+      "earliest_hour": 31
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 31,
+      "vessel": "V08"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s3",
+   "request": "Don't berth Esmeralda before hour 78.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V05",
+      "earliest_hour": 78
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 78,
+      "vessel": "V05"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s3",
+   "request": "El Humboldt viene con 12 horas de retraso.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V08",
+      "earliest_hour": 61
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 51,
+      "vessel": "V08"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": false,
+   "plan_respects_truth": false
+  },
+  {
+   "instance": "n12-s3",
+   "request": "Galeon must berth between metre 370 and 460, near its yard block. Baru must berth between metre 120 and 200, near its yard block.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V07",
+      "min_metre": 370,
+      "max_metre": 460
+     },
+     {
+      "vessel": "V02",
+      "min_metre": 120,
+      "max_metre": 200
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 460,
+      "min_metre": 370,
+      "vessel": "V07"
+     },
+     {
+      "max_metre": 200,
+      "min_metre": 120,
+      "vessel": "V02"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s3",
+   "request": "Nos avisan que el Lucero llega 6 horas tarde.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V12",
+      "earliest_hour": 74
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 77,
+      "vessel": "V12"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": false,
+   "plan_respects_truth": true
+  },
+  {
+   "instance": "n12-s3",
+   "request": "Dorado can't start until hour 22, customs hold.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V04",
+      "earliest_hour": 22
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 22,
+      "vessel": "V04"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s3",
+   "request": "El Caribe viene con 5 horas de retraso. Se dañó una grúa: el Galeon solo puede trabajar con 1.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V03",
+      "earliest_hour": 29
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V07",
+      "cranes": 1
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 29,
+      "vessel": "V03"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V07"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s3",
+   "request": "Whatever you do, don't touch Jaguar's berth.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V10"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": false,
+   "plan_respects_truth": true
+  },
+  {
+   "instance": "n12-s3",
+   "request": "El Galeon tiene que quedar entre el metro 170 y el 280.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V07",
+      "min_metre": 170,
+      "max_metre": 280
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 280,
+      "min_metre": 170,
+      "vessel": "V07"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s3",
+   "request": "Galeon gets at most 1 cranes this call.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V07",
+      "cranes": 1
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V07"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n12-s3",
+   "request": "El Faro tiene que quedar entre el metro 120 y el 180. Mantengan el plan del Baru como está.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V02"
+    ],
+    "positions": [
+     {
+      "vessel": "V06",
+      "min_metre": 120,
+      "max_metre": 180
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V02"
+    ],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 180,
+      "min_metre": 120,
+      "vessel": "V06"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s0",
+   "request": "Leave Nevado exactly where it is. Aurora is running 2 hours late.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V01",
+      "earliest_hour": 55
+     }
+    ],
+    "keep": [
+     "V14"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 55,
+      "vessel": "V01"
+     }
+    ],
+    "keep": [
+     "V14"
+    ],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 800,
+      "min_metre": 0,
+      "vessel": "V14"
+     }
+    ]
+   },
+   "exact": false,
+   "plan_respects_truth": true
+  },
+  {
+   "instance": "n16-s0",
+   "request": "Se dañó una grúa: el Pacifico solo puede trabajar con 1. Mantengan el plan del Esmeralda como está.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V05"
+    ],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V16",
+      "cranes": 1
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V05"
+    ],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V16"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s0",
+   "request": "Don't berth Humboldt before hour 90.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V08",
+      "earliest_hour": 90
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 90,
+      "vessel": "V08"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s0",
+   "request": "Nos avisan que el Caribe llega 5 horas tarde.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V03",
+      "earliest_hour": 41
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 41,
+      "vessel": "V03"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s0",
+   "request": "Pacifico is running 4 hours late.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V16",
+      "earliest_hour": 28
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 28,
+      "vessel": "V16"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s0",
+   "request": "Que el Faro no empiece antes de la hora 46.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V06",
+      "earliest_hour": 46
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 46,
+      "vessel": "V06"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s0",
+   "request": "Whatever you do, don't touch Nevado's berth. Galeon can't start until hour 78, customs hold.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V07",
+      "earliest_hour": 78
+     }
+    ],
+    "keep": [
+     "V14"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 78,
+      "vessel": "V07"
+     }
+    ],
+    "keep": [
+     "V14"
+    ],
+    "max_cranes": [
+     {
+      "cranes": 2,
+      "vessel": "V14"
+     }
+    ],
+    "positions": []
+   },
+   "exact": false,
+   "plan_respects_truth": false
+  },
+  {
+   "instance": "n16-s0",
+   "request": "Ubiquen al Orinoco con la popa entre 420 y 520 metros.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V15",
+      "min_metre": 420,
+      "max_metre": 520
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 520,
+      "min_metre": 420,
+      "vessel": "V15"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s0",
+   "request": "Aurora is running 10 hours late.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V01",
+      "earliest_hour": 63
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 63,
+      "vessel": "V01"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s0",
+   "request": "No muevan al Caribe, ya está confirmado con la naviera.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V03"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V03"
+    ],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s1",
+   "request": "Put Esmeralda with its stern somewhere from 40 m to 170 m.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V05",
+      "min_metre": 40,
+      "max_metre": 170
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 170,
+      "min_metre": 40,
+      "vessel": "V05"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s1",
+   "request": "El Faro no puede atracar antes de la hora 59.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V06",
+      "earliest_hour": 59
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 59,
+      "vessel": "V06"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s1",
+   "request": "Jaguar can't start until hour 42, customs hold.",
+   "language": "en",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V10",
+      "earliest_hour": 42
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 42,
+      "vessel": "V10"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s1",
+   "request": "Máximo 1 grúas para el Nevado.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V14",
+      "cranes": 1
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V14"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s1",
+   "request": "One of the cranes on Humboldt is down; it can only get 1.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [],
+    "max_cranes": [
+     {
+      "vessel": "V08",
+      "cranes": 1
+     }
+    ]
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [
+     {
+      "cranes": 1,
+      "vessel": "V08"
+     }
+    ],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s1",
+   "request": "El Kogui no puede atracar antes de la hora 80.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V11",
+      "earliest_hour": 80
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 80,
+      "vessel": "V11"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s1",
+   "request": "Put Kogui with its stern somewhere from 190 m to 280 m.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V11",
+      "min_metre": 190,
+      "max_metre": 280
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 280,
+      "min_metre": 190,
+      "vessel": "V11"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s1",
+   "request": "Mantengan el plan del Lucero como está.",
+   "language": "es",
+   "truth": {
+    "delays": [],
+    "keep": [
+     "V12"
+    ],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [
+     "V12"
+    ],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s1",
+   "request": "Put Magdalena with its stern somewhere from 340 m to 430 m.",
+   "language": "en",
+   "truth": {
+    "delays": [],
+    "keep": [],
+    "positions": [
+     {
+      "vessel": "V13",
+      "min_metre": 340,
+      "max_metre": 430
+     }
+    ],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [],
+    "keep": [],
+    "max_cranes": [],
+    "positions": [
+     {
+      "max_metre": 430,
+      "min_metre": 340,
+      "vessel": "V13"
+     }
+    ]
+   },
+   "exact": true
+  },
+  {
+   "instance": "n16-s1",
+   "request": "Que el Humboldt no empiece antes de la hora 48.",
+   "language": "es",
+   "truth": {
+    "delays": [
+     {
+      "vessel": "V08",
+      "earliest_hour": 48
+     }
+    ],
+    "keep": [],
+    "positions": [],
+    "max_cranes": []
+   },
+   "parsed": {
+    "delays": [
+     {
+      "earliest_hour": 48,
+      "vessel": "V08"
+     }
+    ],
+    "keep": [],
+    "max_cranes": [],
+    "positions": []
+   },
+   "exact": true
+  }
+ ]
+}
