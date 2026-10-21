@@ -89,7 +89,7 @@ export default function App() {
 
       <nav className="tabs">
         {Object.entries(PLANNERS).map(([k, label]) => {
-          const p = inst?.plans[k]
+          const p = inst ? inst.plans[k] : undefined
           const disabled = !p
           return (
             <button
@@ -100,15 +100,17 @@ export default function App() {
                 setPlanner(k)
                 setReplanned(null)
               }}
-              title={disabled ? 'run scripts/plan_benchmark.py to get the LLM plans' : ''}
+              title={p === undefined ? 'run scripts/plan_benchmark.py to get the LLM plans' : ''}
             >
               <span>{label}</span>
               <small>
-                {p == null
+                {p === undefined
                   ? 'not run'
-                  : p.violations.length
-                    ? `infeasible · ${p.violations.length} violations`
-                    : `cost ${p.cost} · gap ${gap(p.cost)}`}
+                  : p === null
+                    ? 'no feasible plan in 5 attempts'
+                    : p.violations.length
+                      ? `infeasible · ${p.violations.length} violations`
+                      : `cost ${p.cost} · gap ${gap(p.cost)}`}
               </small>
             </button>
           )

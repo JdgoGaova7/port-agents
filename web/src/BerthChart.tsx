@@ -49,12 +49,18 @@ export default function BerthChart({ vessels, plan, quay, cranes, highlight, con
           day {d / 24 + 1}
         </text>
       ))}
+      <clipPath id="quay">
+        <rect x={PAD.l} y={PAD.t} width={W - PAD.l - PAD.r} height={QUAY_H} />
+      </clipPath>
+      {/* ships an LLM put past the end of the quay are cut at its edge; the violation list says where they went */}
+      <g clipPath="url(#quay)">
       {plan.map((a, i) => {
         const v = byId.get(a.vessel)
         if (!v) return null
         const wait = a.start - v.arrival
         const top = y(a.position)
         const h = y(a.position + v.length) - top
+        const w = x(a.end) - x(a.start)
         const cls = [
           'ship',
           conflicted.has(a.vessel) ? 'bad' : '',
@@ -75,17 +81,20 @@ export default function BerthChart({ vessels, plan, quay, cranes, highlight, con
               rx="3"
               fill={PALETTE[i % PALETTE.length]}
             />
-            <text x={x(a.start) + 5} y={top + 14} className="label">
-              {v.id} {v.name.split(' (')[0]}
-            </text>
-            {h > 30 && (
+            {w > 34 && (
+              <text x={x(a.start) + 5} y={top + 14} className="label">
+                {w > 90 ? `${v.id} ${v.name.split(' (')[0]}` : v.id}
+              </text>
+            )}
+            {h > 30 && w > 60 && (
               <text x={x(a.start) + 5} y={top + 27} className="sub">
-                {a.cranes} QC · {a.end - a.start} h{wait > 0 ? ` · waited ${wait} h` : ''}
+                {a.cranes} QC · {a.end - a.start} h{wait > 0 && w > 130 ? ` · waited ${wait} h` : ''}
               </text>
             )}
           </g>
         )
       })}
+      </g>
       <text x={PAD.l} y={PAD.t + QUAY_H + 26} className="tick">
         quay cranes in use (of {cranes})
       </text>
