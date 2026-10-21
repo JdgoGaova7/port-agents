@@ -1,0 +1,16 @@
+{
+ "model": "qwen3_4b-instruct",
+ "problems": 164,
+ "pass@1_base": 0.8353658536585366,
+ "pass@1_reflexion": 0.8841463414634146,
+ "fixed_by_reflexion": 10,
+ "broken_by_reflexion": 2,
+ "mean_iterations": 1.5975609756097562,
+ "own_tests_vs_hidden": {
+  "tp": 0.7560975609756098,
+  "fn": 0.07926829268292683,
+  "fp": 0.04878048780487805,
+  "tn": 0.11585365853658537
+ },
+ "no_valid_tests": 12
+}
