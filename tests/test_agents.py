@@ -50,7 +50,21 @@ def test_interface_turns_a_request_into_solver_constraints():
               "max_cranes": [{"vessel": "V02", "cranes": 1}]}
     c = to_constraints(parsed, plan)
     assert c.earliest == {"V02": 5} and c.max_cranes == {"V02": 1} and "V01" in c.fixed
-    got, sol = replan(Scripted([json.dumps(parsed)]), INST, plan, "Baru is 3 hours late and lost a crane")
+    said = {"late": [{"vessel": "V02", "hours": 3}], "not_before": [], "keep": ["V01"], "positions": [],
+            "max_cranes": [{"vessel": "V02", "cranes": 1}]}
+    got, sol = replan(Scripted([json.dumps(said)]), INST, plan, "Baru is 3 hours late and lost a crane")
     b = next(a for a in sol.plan if a.vessel == "V02")
     assert got == parsed and b.start >= 5 and b.cranes == 1
     assert next(a for a in sol.plan if a.vessel == "V01") == next(a for a in plan if a.vessel == "V01")
+
+
+def test_code_mode_does_the_arithmetic():
+    from port_agents.application.interface_agent import describe as describe_iface
+    from port_agents.application.interface_agent import resolve
+
+    parsed = {"late": [{"vessel": "V02", "hours": 6}, {"vessel": "V99", "hours": 1}],
+              "not_before": [{"vessel": "V01", "hour": 40}], "keep": [], "positions": [], "max_cranes": []}
+    assert resolve(parsed, INST)["delays"] == [{"vessel": "V02", "earliest_hour": 8},
+                                               {"vessel": "V01", "earliest_hour": 40}]
+    text = describe_iface(INST, [], "code")
+    assert "- late:" in text and "earliest_hour" not in text and "- keep:" in text

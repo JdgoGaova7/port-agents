@@ -10,7 +10,7 @@ class FakeOllama:
         pass
 
     def chat(self, messages, schema=None, temperature=None):
-        return json.dumps({"delays": [{"vessel": "V03", "earliest_hour": 45}], "keep": [], "positions": [],
+        return json.dumps({"late": [{"vessel": "V03", "hours": 9}], "not_before": [], "keep": [], "positions": [],
                            "max_cranes": []})
 
 

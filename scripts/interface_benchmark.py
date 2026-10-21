@@ -22,7 +22,7 @@ def main(args):
         inst = generate(n, seed)
         plan = solve(inst, time_limit=30).plan
         for request, truth, lang in generate_requests(inst, args.per_instance, seed=1000 + k):
-            parsed = understand(llm, inst, plan, request)
+            parsed = understand(llm, inst, plan, request, args.mode)
             ok = same(parsed, truth)
             row = {"instance": inst.name, "request": request, "language": lang, "truth": truth, "parsed": parsed,
                    "exact": ok}
@@ -33,11 +33,12 @@ def main(args):
                 row["plan_respects_truth"] = bool(wrong.plan) and respects(inst, wrong.plan, truth_c)
             rows.append(row)
             print(f"  {'OK ' if ok else 'BAD'} {request}", flush=True)
-    out = Path("results/interface") / f"{args.model.replace(':', '_')}.json"
+    out = Path("results/interface") / f"{args.model.replace(':', '_')}_{args.mode}-computes.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     es = [r for r in rows if r["language"] == "es"]
     en = [r for r in rows if r["language"] == "en"]
-    summary = {"model": args.model, "requests": len(rows), "exact": sum(r["exact"] for r in rows) / len(rows),
+    summary = {"model": args.model, "mode": args.mode, "requests": len(rows),
+               "exact": sum(r["exact"] for r in rows) / len(rows),
                "exact_english": sum(r["exact"] for r in en) / max(1, len(en)),
                "exact_spanish": sum(r["exact"] for r in es) / max(1, len(es)),
                "wrong_but_plan_still_respects_request": sum(r.get("plan_respects_truth", False) for r in rows),
@@ -61,4 +62,5 @@ if __name__ == "__main__":
     parser.add_argument("--model", default="qwen3:4b-instruct")
     parser.add_argument("--instances", type=int, default=10)
     parser.add_argument("--per-instance", type=int, default=10)
+    parser.add_argument("--mode", choices=["code", "llm"], default="code", help="who adds a delay to the arrival")
     main(parser.parse_args())
