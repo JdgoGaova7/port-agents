@@ -114,6 +114,8 @@ ollama pull qwen3:4b-instruct && ./run.sh ollama   # in another terminal
 
 ## Credits and licenses
 
+- Project idea: number 6 in Maryam Miradi's video
+  [*9 AI Agent Architectures You Must Build to Stand Out*](https://www.youtube.com/watch?v=NcnYOLoCmxU).
 - Shinn, Cassano, Gopinath, Narasimhan & Yao, *Reflexion: Language Agents with Verbal Reinforcement Learning*,
   NeurIPS 2023. The programming prompts follow the authors' repository (github.com/noahshinn/reflexion, MIT).
 - HumanEval: Chen et al., 2021 (OpenAI, MIT).
